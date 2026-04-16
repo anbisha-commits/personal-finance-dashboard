@@ -1,0 +1,18 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac/Windows OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environments (if you and others use them)
+venv/
+env/
+.env
+
+# You might want to ignore your local expenses data if it's personal.
+# If you want to keep your real expenses private but upload everything else, 
+# remove the '#' from the next line to ignore expenses.csv on GitHub:
+# expenses.csv
